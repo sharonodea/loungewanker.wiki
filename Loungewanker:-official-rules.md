@@ -51,8 +51,8 @@ The Judge’s decision is final. Nonetheless, discussion, admiration, questions 
 ## 3. Additional Style Points
 
 3.1 Additional points may be awarded by the Judge for style. This includes, but is not limited to:
-Artistic flair
 
+* Artistic flair
 * Prestige lounge locations (“the Le Grice gambit”)
 * Premium seating such as First, Suites or Seat 1A
 * Commitment to the industry as demonstrated through the medium of laptop stickers
