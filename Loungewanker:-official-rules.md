@@ -20,7 +20,7 @@ Additional points will be awarded for style at the Judge’s discretion. Points 
 * Footwear
 * Tech
 
-The Judge’s decision is final. Nonetheless, discussion, admiration, questions about and likes of these photos is encouraged and - it seems - inevitable.
+The Regulator’s decision is final. Nonetheless, discussion, admiration, questions about and likes of these photos is encouraged and - it seems - inevitable.
 
 # Competition Regulations
 
@@ -46,11 +46,11 @@ The Judge’s decision is final. Nonetheless, discussion, admiration, questions 
 
 2.3 Digital boarding passes may be substituted for paper ones (“the MacLean Rule”)
 
-2.4 It will be the Judge’s sole decision as to whether any eligibility requirement has or has not been met and she may require evidence or confirmation from entrants before awarding points. The Judge reserves the right to mock any entry which does not comply with these Regulations.
+2.4 It will be the Judge’s sole decision as to whether any eligibility requirement has or has not been met and she may require evidence or confirmation from entrants before awarding points. The Regulator reserves the right to mock any entry which does not comply with these Regulations.
 
 ## 3. Additional Style Points
 
-3.1 Additional points may be awarded by the Judge for style. This includes, but is not limited to:
+3.1 Additional points may be awarded by the Regulator for style. This includes, but is not limited to:
 
 * Artistic flair
 * Prestige lounge locations (“the Le Grice gambit”)
@@ -59,13 +59,13 @@ The Judge’s decision is final. Nonetheless, discussion, admiration, questions 
 * Enviable tech kit
 * Sick creps
 
-2.2 Style Points can only be awarded on the basis of evidence visible in the Photograph. For example, points can only be awarded for seat assignments if this is visible on an accompanying boarding pass.
+3.2 Style Points can only be awarded on the basis of evidence visible in the Photograph. For example, points can only be awarded for seat assignments if this is visible on an accompanying boarding pass.
 
-2.2  Style Points are awarded entirely at the whim of the Judge.
+3.3  Style Points are awarded entirely at the whim of the Regulator.
 
 ## 4. Entry Methods
 
-4.1 Twitter: Photographic evidence should be posted on twitter.com together with the hashtag #loungewanker so it can be discussed and derided by the court of public opinion before the Judge adjudicates
+4.1 Twitter: Photographic evidence should be posted on twitter.com together with the hashtag #loungewanker so it can be discussed and derided by the court of public opinion before the Regulator adjudicates
 
 4.2 Instagram: Lounge Wankers may choose to share their entry on Instagram
 
