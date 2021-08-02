@@ -12,6 +12,7 @@ The standard #loungewanker picture will comprise the following six elements, eac
 * A local newspaper (by way of a ‘physical geotag’ to demonstrate current location)
 * A laptop
 * Feet
+* Face mask or other personal protective equipment
 
 Additional points will be awarded for style at the Judge’s discretion. Points have previously been awarded for exceptional:
 * Lounge location
