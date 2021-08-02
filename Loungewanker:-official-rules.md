@@ -5,7 +5,7 @@ Participants are typically frequent flyers working in technology or business. Th
 
 # What elements are required in a #loungewanker photo?
 
-The standard #loungewanker picture will comprise the following six elements, each being awarded a single point:
+The standard #loungewanker picture will comprise the following seven elements, each being awarded a single point:
 * A passport
 * A boarding pass (or other indicator of destination and travel class)
 * A drink
