@@ -35,13 +35,14 @@ The Regulator’s decision is final. Nonetheless, discussion, admiration, questi
 
 ## 2. Core Game
 
-2.1 A single point is awarded for each of the six core elements:
+2.1 A single point is awarded for each of the seven core elements:
 * A passport
 * A boarding pass
 * A drink
 * A local newspaper
 * A laptop
 * Feet
+* Face mask/PPE
 
 2.2 Points cannot be awarded for any elements not visible in the photograph (“the Nigel Paradox”)
 
