@@ -20,6 +20,7 @@ Additional points will be awarded for style at the Judge’s discretion. Points 
 * Laptop stickers
 * Footwear
 * Tech
+* Exercise equipment, eg a Peloton
 
 The Regulator’s decision is final. Nonetheless, discussion, admiration, questions about and likes of these photos is encouraged and - it seems - inevitable.
 
